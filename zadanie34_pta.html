@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Zadanie 34 – UserView</title>
+</head>
+<body>
+
+  <h2>Użytkownicy</h2>
+  <ul id="usersList"></ul>
+
+  <script>
+       function User(email, haslo, avatarUrl) {
+      this.email = email;
+      this.haslo = haslo;
+      this.avatarUrl = avatarUrl;
+    }
+
+       function UserView(user) {
+      this.user = user;
+
+           var li = document.createElement('li');
+
+      var img = document.createElement('img');
+      img.src = user.avatarUrl || '';
+      img.alt = 'Avatar';
+      img.width = 40;
+      img.height = 40;
+
+      var a = document.createElement('a');
+      a.href = 'mailto:' + (user.email || '');
+      a.textContent = user.email || '';
+
+      li.appendChild(img);
+      li.appendChild(document.createTextNode(' ')); // mały odstęp
+      li.appendChild(a);
+
+         this.dom = li;
+    }
+
+       UserView.prototype.refresh = function () {
+      var img = this.dom.querySelector('img');
+      var a = this.dom.querySelector('a');
+
+      if (img) img.src = this.user.avatarUrl || '';
+      if (a) {
+        a.href = 'mailto:' + (this.user.email || '');
+        a.textContent = this.user.email || '';
+      }
+    };
+
+
+    var u1 = new User('dawid@gmail.com', 'dddd', 'https://i.pravatar.cc/100?img=1');
+    var u2 = new User('malpa@gmail.com', 'maslo', 'https://i.pravatar.cc/100?img=2');
+
+   
+    var list = document.getElementById('usersList');
+    var v1 = new UserView(u1);
+    var v2 = new UserView(u2);
+
+    list.appendChild(v1.dom);
+    list.appendChild(v2.dom);
+
+  </script>
+</body>
+</html>

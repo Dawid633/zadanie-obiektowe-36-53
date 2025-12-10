@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <title>Zadanie 51</title>
+</head>
+<body>
+    <script language="JavaScript">
+        var ile_razy_ptas = prompt("Ile razy powtórzyć napis?");
+        var ile_razy_ptas = parseInt(ile_razy_ptas);
+        
+        var inicjaly_ptas = prompt("Podaj Twoje inicjały:");
+        
+        for (var i_ptas = 1; i_ptas <= ile_razy_ptas; i_ptas++) {
+            for (var k_ptas = 1; k_ptas <= i_ptas; k_ptas++) {
+                document.write("&nbsp;");
+            }
+            document.write(i_ptas + "_" + inicjaly_ptas + "_" + i_ptas + "<br>");
+        }
+    </script>
+</body>
+</html>

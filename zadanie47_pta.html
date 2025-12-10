@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sprawdzenie danych Ptaszyński</title>
+    <meta charset="utf-8">
+</head>
+<body>
+<div style="color:red;font-size:50px;">
+    <script language="JavaScript">
+        do {
+            var liczba1_ptas = prompt("a="," ");
+            var a_ptas = parseFloat(liczba1_ptas);
+            var liczba2_ptas = prompt("b="," ");
+            var b_ptas = parseFloat(liczba2_ptas);
+            var liczba3_ptas = prompt("c="," ");
+            var c_ptas = parseFloat(liczba3_ptas);
+        }
+        while (!((a_ptas < b_ptas + c_ptas) && (b_ptas < a_ptas + c_ptas) && (c_ptas < a_ptas + b_ptas) && (a_ptas > 0) && (b_ptas > 0) && (c_ptas > 0)));
+        
+        document.write("Boki: " + a_ptas + " " + b_ptas + " " + c_ptas + "<br>");
+    </script>
+</div>
+</body>
+</html>

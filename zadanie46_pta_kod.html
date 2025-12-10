@@ -1,0 +1,28 @@
+<textarea readonly rows="33" cols="81">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sprawdzenie danych Ptaszyński</title>
+    <meta charset="utf-8">
+</head>
+<body>
+<div style="color:red;font-size:50px;">
+    <script language="JavaScript">
+        do {
+            var liczba1_ptas = prompt("wysokość=","");
+            var h_ptas = parseFloat(liczba1_ptas);
+        }
+        while (h_ptas <= 0);
+        
+        do {
+            var liczba2_ptas = prompt("podstawę=","");
+            var a_ptas = parseFloat(liczba2_ptas);
+        }
+        while(!(a_ptas > 0));
+        
+        var Pole_ptas = a_ptas * h_ptas / 2;
+        document.write("Pole=" + Pole_ptas.toFixed(2) + " cm^2" + "<br>");
+    </script>
+</div>
+</body>
+</html>

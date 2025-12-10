@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <title>Ptaszyński – Zadanie 50</title>
+</head>
+<body>
+    <script>
+
+        document.write("<div style='color:red;font-size:2cm;'>Ptaszyński</div>");
+        document.write("<div style='color:blue;font-size:5mm;'>Wyprowadzanie liczb od 1 do 10 przesuniętych o jedną spację w prawo. Demonstracja pętli zagnieżdżonych.</div><br>");
+
+        for (var i_pta = 1; i_pta <= 10; i_pta++) {
+            for (var k_pta = 1; k_pta <= i_pta; k_pta++) {
+                document.write("&nbsp;");
+            }
+            document.write(i_pta + "<br>");
+        }
+
+    </script>
+</body>
+</html>

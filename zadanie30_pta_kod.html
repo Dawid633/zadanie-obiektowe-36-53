@@ -1,0 +1,25 @@
+<textarea name="nazwa" cols="95" rows="40" readonly>
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta charset="UTF-8"><title>Zadanie 30 – Autobus</title></head>
+<body>
+<script>
+var autobus = {
+  ilu_pasazerow: 42,
+  marka: 'Solaris',
+  numer_linii: '149',
+
+  autobus_wyswietl_ptaszynski: function () {
+    document.write('Ilu pasażerów: ' + this.ilu_pasazerow + '<br>');
+    document.write('Marka: ' + this.marka + '<br>');
+    document.write('Numer linii: ' + this.numer_linii + '<br><br>');
+  }
+};
+
+autobus.autobus_wyswietl_ptaszynski();
+document.write('Nazwa obiektu: autobus<br>');
+document.write('Pola: ilu_pasazerow, marka, numer_linii<br>');
+document.write('Nazwa metody: autobus_wyswietl_ptaszynski()<br>');
+</script>
+</body>
+</html>

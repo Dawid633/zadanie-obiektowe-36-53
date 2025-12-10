@@ -1,0 +1,47 @@
+<textarea name="nazwa" cols="95" rows="40" readonly>
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta charset="UTF-8"><title>Zadanie 32 – Autobus</title></head>
+<body>
+<script>
+
+function Autobus(marka, numer_linii, ilu_pasazerow, przystanek_koncowy) {
+  this.marka = marka;
+  this.numer_linii = numer_linii;
+  this.ilu_pasazerow = ilu_pasazerow;
+  this.przystanek_koncowy = przystanek_koncowy;
+}
+
+
+Autobus.prototype.autobus_wyswietl_ptaszynski = function () {
+  document.write(
+    'Marka: ' + this.marka +
+    ', Linia: ' + this.numer_linii +
+    ', Pasażerów: ' + this.ilu_pasazerow +
+    ', Koniec trasy: ' + this.przystanek_koncowy + '<br>'
+  );
+};
+
+
+var autobus1 = new Autobus('Solaris', '149', 42, 'Dworzec Główny');
+var autobus2 = new Autobus('MAN',     '199', 35, 'Osiedle Leśne');
+var autobus3 = new Autobus('Volvo',   '262', 28, 'Port Lotniczy');
+
+
+document.write('<b>Dostęp do pól (przykłady):</b><br>');
+document.write('autobus1.marka = ' + autobus1.marka + ', autobus1.numer_linii = ' + autobus1.numer_linii + '<br><br>');
+
+document.write('<b>Dane (metoda z prototypu):</b><br>');
+autobus1.autobus_wyswietl_ptaszynski();
+autobus2.autobus_wyswietl_ptaszynski();
+autobus3.autobus_wyswietl_ptaszynski();
+
+
+autobus1.rok = 2025;
+function autobus_pokaz_ptaszynski_ucznia() {
+  document.write('<br>Nowe pole w autobus1 (rok): ' + autobus1.rok + '<br>');
+}
+autobus_pokaz_ptaszynski_ucznia();
+</script>
+</body>
+</html>
